@@ -4,24 +4,35 @@ body {
 }
 
 .card {
+  box-sizing: border-box;
   width: 400px;
   background: #fff;
   margin: 16px auto;
+  padding: 11px 5px 8px;
 }
 
 .title {
   background: #e3f4ff;
+  margin: 0px;
+  padding: 5px;
+  font-size: 16px;
 }
 
 .content {
   background: #e3f4ff;
+  margin: 6px auto;
+  padding: 10px;
 }
 
 .button-container {
   background: #e3f4ff;
+  text-align: center;
+  padding: 5px;
 }
 
 button {
+  display: block;
   background: white;
   border: 1px solid #eee;
+  margin: 0 auto;
 }
